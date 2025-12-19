@@ -225,8 +225,6 @@ body {
    }
  }
 
-
-
  .install-button {
    position: fixed;
    bottom: 20px;
@@ -277,7 +275,6 @@ body {
    }
  }
 
- /* Notification styles */
  .install-notification {
    position: fixed;
    top: 20px;
